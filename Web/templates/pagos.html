@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block title %}Métodos de Pago | Láctea Raíz{% endblock %}
+
+{% block content %}
+<section class="payments-page page-section fade-in">
+    <div class="container-narrow">
+        <div class="section-header text-center">
+            <h1>Métodos de Pago Seguros</h1>
+            <p>Facilitamos tu experiencia. Pide y paga cómodamente a través de nuestros canales confirmados.</p>
+        </div>
+
+        <div class="payment-cards-grid mt-4">
+            <!-- Nequi -->
+            <div class="payment-card glass-panel">
+                <div class="payment-icon nequi">📱</div>
+                <div class="payment-details">
+                    <h3>Nequi</h3>
+                    <p>Transferencia rápida. Te confirmamos el número por WhatsApp al finalizar tu pedido.</p>
+                </div>
+            </div>
+            
+            <!-- Bancolombia -->
+            <div class="payment-card glass-panel">
+                <div class="payment-icon bancolombia">🏦</div>
+                <div class="payment-details">
+                    <h3>Bancolombia</h3>
+                    <p>Transferencias a cuenta de ahorros. Envía el comprobante a nuestra línea de atención.</p>
+                </div>
+            </div>
+
+            <!-- Nu -->
+            <div class="payment-card glass-panel">
+                <div class="payment-icon nu">🟣</div>
+                <div class="payment-details">
+                    <h3>NuBank</h3>
+                    <p>Pagos y transferencias desde tu cuenta Nu sin costo.</p>
+                </div>
+            </div>
+
+            <!-- Efectivo -->
+            <div class="payment-card glass-panel">
+                <div class="payment-icon efectivo">💵</div>
+                <div class="payment-details">
+                    <h3>Efectivo Contraentrega</h3>
+                    <p>Paga exacto al recibir tu pedido en la puerta de tu casa.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="alert-box info mt-5">
+            <strong>¿Tienes dudas?</strong> No realizamos cobros en la página web. Tu pedido se finaliza y coordina de manera personalizada por WhatsApp para garantizar tu seguridad y la frescura de tu entrega.
+        </div>
+    </div>
+</section>
+{% endblock %}

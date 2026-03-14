@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Láctea Raíz | Yogur Artesanal Bogotá{% endblock %}</title>
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <header>
+        <div class="logo">Láctea<span>Raíz</span></div>
+        <nav class="nav-links">
+            <a href="{{ url_for('home') }}" class="{% if request.endpoint == 'home' %}active{% endif %}">Inicio</a>
+            <a href="{{ url_for('sabores') }}" class="{% if request.endpoint == 'sabores' %}active{% endif %}">Sabores</a>
+            <a href="{{ url_for('pagos') }}" class="{% if request.endpoint == 'pagos' %}active{% endif %}">Pagos</a>
+            <a href="{{ url_for('envios') }}" class="{% if request.endpoint == 'envios' %}active{% endif %}">Envíos</a>
+            <a href="{{ url_for('nosotros') }}" class="{% if request.endpoint == 'nosotros' %}active{% endif %}">Nosotros</a>
+            <a href="https://wa.me/TUNUMERO" class="nav-contact">Pedir Ahora</a>
+        </nav>
+        
+        <!-- Mobile Menu Toggle -->
+        <div class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <main class="fade-in">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Global Floating WhatsApp Cart Components -->
+    <div id="cart-button">
+        <svg xmlns="http://www.w3.org/.svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-bag"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        <span id="cart-count">0</span>
+    </div>
+    
+    <div id="cart-overlay" class="hidden"></div>
+    
+    <aside id="cart-sidebar" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Tu Pedido Local</h3>
+            <button id="close-cart" class="btn-close-cart">✕</button>
+        </div>
+        <div class="cart-items"></div>
+        <div class="checkout-footer">
+            <div class="checkout-row">
+                <span>Total Estimado:</span>
+                <strong id="cart-total">$0</strong>
+            </div>
+            <div class="checkout-actions">
+                <button id="btn-clear" class="btn-outline">Vaciar</button>
+                <button id="btn-checkout" class="btn-primary btn-full"><span class="wa-icon">💬</span> Pedir por WhatsApp</button>
+            </div>
+        </div>
+    </aside>
+
+    <a href="https://wa.me/TUNUMERO" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Láctea Raíz">
+    </a>
+
+    <!-- Cargar script del carrito en todas las páginas -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <!-- Script for mobile menu -->
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{% extends 'base.html' %}
+{% block title %}Láctea Raíz | El yogur como debe ser{% endblock %}
+
+{% block content %}
+<!-- Premium Hero Section -->
+<section class="hero premium-hero fade-in">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-content glass-panel-hero">
+        <span class="badge">100% Natural</span>
+        <h1 class="display-title">El sabor de lo <br> <span class="highlight-gold">Genuino</span></h1>
+        <p class="hero-lead">
+            Yogur artesanal espeso, cremoso y hecho con leche de origen.
+            Una experiencia premium para los amantes del buen gusto.
+        </p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('sabores') }}" class="btn-primary btn-lg">Descubrir Sabores</a>
+            <a href="{{ url_for('nosotros') }}" class="btn-outline btn-lg">Nuestra Historia</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features Highlight Section -->
+<section class="quick-features page-section">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-item text-center">
+                <div class="feature-icon">🌿</div>
+                <h4>Pura Naturaleza</h4>
+                <p>Cero conservantes, almidones o colorantes artificiales.</p>
+            </div>
+            <div class="feature-item text-center">
+                <div class="feature-icon">🥛</div>
+                <h4>Leche Entera</h4>
+                <p>Calidad superior directamente de pequeños productores de la sabana.</p>
+            </div>
+            <div class="feature-item text-center">
+                <div class="feature-icon">🍯</div>
+                <h4>Melados Caseros</h4>
+                <p>Nuestra fruta es procesada a mano con técnicas tradicionales.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Cta Banner -->
+<section class="cta-banner mt-5 mb-5 fade-in">
+    <div class="container text-center">
+        <div class="cta-content glass-panel">
+            <h2>Listo para probar la diferencia?</h2>
+            <p>Conoce nuestros tamaños de Litro y personales, y recibe un producto recién hecho en la puerta de tu casa.</p>
+            <a href="{{ url_for('sabores') }}" class="btn-primary mt-3">Ver Tienda Local</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

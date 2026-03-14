@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% block title %}Sabores y Tamaños | Láctea Raíz{% endblock %}
+
+{% block content %}
+<section class="products page-section fade-in">
+    <div class="section-header text-center">
+        <h1>Nuestros Sabores Artesanales</h1>
+        <p class="section-subtitle">Pura fruta, leche de origen y fermento natural. Sin conservantes ni pesadez.</p>
+    </div>
+    
+    <div class="product-grid">
+        <!-- Fresa -->
+        <div class="product-card glass-panel">
+            <div class="product-icon">🍓</div>
+            <div class="product-info">
+                <h3>Yogur de Fresa</h3>
+                <p class="product-desc">Dulzor natural y trozos de fruta fresca. El clásico favorito.</p>
+                <div class="product-variants">
+                    <div class="variant">
+                        <span class="size">1 Litro</span>
+                        <span class="price">$15.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Fresa" data-size="1 L" data-price="15000">Agregar</button>
+                    </div>
+                    <div class="variant">
+                        <span class="size">150 ml</span>
+                        <span class="price">$4.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Fresa" data-size="150 ml" data-price="4000">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mora -->
+        <div class="product-card glass-panel">
+            <div class="product-icon">🍇</div>
+            <div class="product-info">
+                <h3>Yogur de Mora</h3>
+                <p class="product-desc">Cítrico, intenso y lleno de antioxidantes. Perfecto para mañanas.</p>
+                <div class="product-variants">
+                    <div class="variant">
+                        <span class="size">1 Litro</span>
+                        <span class="price">$15.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Mora" data-size="1 L" data-price="15000">Agregar</button>
+                    </div>
+                    <div class="variant">
+                        <span class="size">150 ml</span>
+                        <span class="price">$4.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Mora" data-size="150 ml" data-price="4000">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Melocotón -->
+        <div class="product-card glass-panel">
+            <div class="product-icon">🍑</div>
+            <div class="product-info">
+                <h3>Yogur de Melocotón</h3>
+                <p class="product-desc">Suave, aromático y reconfortante. El equilibrio perfecto.</p>
+                <div class="product-variants">
+                    <div class="variant">
+                        <span class="size">1 Litro</span>
+                        <span class="price">$15.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Melocotón" data-size="1 L" data-price="15000">Agregar</button>
+                    </div>
+                    <div class="variant">
+                        <span class="size">150 ml</span>
+                        <span class="price">$4.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Melocotón" data-size="150 ml" data-price="4000">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Natural -->
+        <div class="product-card glass-panel">
+            <div class="product-icon">🤍</div>
+            <div class="product-info">
+                <h3>Yogur Natural</h3>
+                <p class="product-desc">Sin azúcar añadida. Cremoso e ideal para recetas o muesli.</p>
+                <div class="product-variants">
+                    <div class="variant">
+                        <span class="size">1 Litro</span>
+                        <span class="price">$15.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Natural" data-size="1 L" data-price="15000">Agregar</button>
+                    </div>
+                    <div class="variant">
+                        <span class="size">150 ml</span>
+                        <span class="price">$4.000</span>
+                        <button class="btn-primary btn-sm add-to-cart" data-name="Natural" data-size="150 ml" data-price="4000">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
